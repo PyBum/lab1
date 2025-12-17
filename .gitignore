@@ -1,0 +1,6 @@
+# Временные файлы
+*.tmp
+*.log
+*.bak
+node_modules/
+*.exe
